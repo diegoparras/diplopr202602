@@ -115,11 +115,11 @@ Los orquestadores (Claude Code, Codex, OpenCode) aparecen en la clase 12 como
 herramienta de construcción y vuelven en la 16 como capa que maneja n8n desde
 afuera vía MCP. Nunca desplazan a n8n del centro.
 
-Estado: publicadas las clases 1 a 19, más el taller de OAuth y la consigna del trabajo final. El módulo 3 cambió la regla: desde la 7 el
+Estado: publicadas las veinte clases, más el taller de OAuth y la consigna del trabajo final. El módulo 3 cambió la regla: desde la 7 el
 caso lo trae cada participante, y la página de la 7 tiene un taller que convierte
 su proceso en algoritmo y le baja el esqueleto de n8n armado. Las actividades se
 encadenan por `localStorage`: la 6 alimenta la 7, la 7 alimenta la 8, la 8
-alimenta la 9, la 9 alimenta la 10, la 10 alimenta la 11, la 11 alimenta la 12, la 12 alimenta la 13, la 13 alimenta la 14 y la 15 (la primera pregunta va a la 14, la segunda a la 15) la 14 alimenta la 15, la 15 y la 13 alimentan la 16 (el `docker ps` y los frenos) la 16 alimenta la 17 (quién aprueba qué) la 17 alimenta la 18 (los ocho casos y qué medirías) la 18 alimenta la 19 (un cambio medido y el día que se cae) y la 19 alimenta la 20 (el antes y después y qué hace la solución cuando algo se cae: las dos preguntas de la defensa). Con la 9 cierra el módulo 3 y quedan
+alimenta la 9, la 9 alimenta la 10, la 10 alimenta la 11, la 11 alimenta la 12, la 12 alimenta la 13, la 13 alimenta la 14 y la 15 (la primera pregunta va a la 14, la segunda a la 15) la 14 alimenta la 15, la 15 y la 13 alimentan la 16 (el `docker ps` y los frenos) la 16 alimenta la 17 (quién aprueba qué) la 17 alimenta la 18 (los ocho casos y qué medirías) la 18 alimenta la 19 (un cambio medido y el día que se cae) y la 19 alimenta la 20 (el antes y después y qué hace la solución cuando algo se cae: las dos preguntas de la defensa, que la 20 muestra arriba de todo). Con la 9 cierra el módulo 3 y quedan
 saldadas las dos deudas que arrastraba: la memoria entre ejecuciones y la
 planilla usada como base de datos en el caso de la 7. La planilla no desaparece
 del caso, cambia de papel: deja de ser la memoria del flujo y queda como la
@@ -325,6 +325,21 @@ capas (panel, google.script.run, código, planilla), el laboratorio en vivo
 con un recorrido de ocho pasos, la tabla de qué se reintenta y qué no, la
 calculadora de modelo barato o caro según cuánto cuesta un error, diez
 pasos de práctica y cinco trampas. Sin workflow de n8n.
+
+La 20 (miércoles 2/12) es **«Proyecto integrador: presentación y defensa»**,
+sin contenido nuevo. Arriba de todo, el enlace a la plataforma de trabajos
+finales (una aplicación web de Apps Script que dio el coordinador: se entra con
+el usuario del campus y la contraseña genérica de la coordinación; ahí están la
+entrega, la nota y la devolución). Piezas: las dos preguntas guardadas en la 19,
+los cuatro momentos de la presentación con un temporizador (minutos por trabajo
+en `clase20-minutos`), un banco de preguntas por módulo, el resumen integrador
+(las cuatro ideas que no cambiaron, clase por clase con lo que dejó abierta cada
+una, el caso de Marcela de la 7 a la 19 y los doce ítems con las clases donde se
+vieron), la consigna y la lista de antes de presentar (`clase20-lista`). **La
+consigna no se copia**: `clase20.js` trae `trabajo-final.html` con `fetch` y
+muestra sus secciones 1 a 8 plegadas; para eso la 20 lleva copiado el bloque
+`tf:comun` del CSS. Si cambia ese bloque, se copia de nuevo. Si el `fetch`
+falla, queda el enlace a la consigna y al PDF.
 
 **El trabajo final** se adaptó el 18/11 del de la diplomatura de IA (comisión
 de los martes, repositorio `diploia202602`): mismos dos caminos, misma grilla

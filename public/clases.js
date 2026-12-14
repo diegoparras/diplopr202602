@@ -78,7 +78,7 @@ const CLASES = [
   { n: 19, fecha: '2026-11-27', dia: 'Viernes',   mod: 'M6', pagina: '19.html',
     titulo: 'El laboratorio: mejorar lo que funciona sin romperlo',
     bajada: 'Un panel HTML adentro de la planilla para cambiar reglas, comparar modelos, medir cada cambio y aguantar el día que OpenAI no responde.' },
-  { n: 20, fecha: '2026-12-02', dia: 'Miércoles', mod: 'M6', pagina: null,
+  { n: 20, fecha: '2026-12-02', dia: 'Miércoles', mod: 'M6', pagina: '20.html',
     titulo: 'Proyecto integrador: presentación y defensa',
     bajada: 'Un proceso real de tu organización, pensado, construido, medido y defendido.' }
 ];
